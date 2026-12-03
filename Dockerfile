@@ -1,3 +1,3 @@
-FROM php:7.0-apache
+FROM php:8.2.36-apache
 COPY src/ /var/www/html
 EXPOSE 80
